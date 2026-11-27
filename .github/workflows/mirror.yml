@@ -1,4 +1,4 @@
-# The mirror of a site on GitHub Pages (restricted-networks design 6.4; plan R5). infra/github in
+# The mirror of a site on GitHub Pages (design 19.4; plan R5). infra/github in
 # the site repository writes this file, mirror.js and mirror-config.json into each second path's
 # repository; edits made here are overwritten.
 #
